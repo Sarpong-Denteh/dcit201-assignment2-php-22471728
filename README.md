@@ -125,4 +125,4 @@ Abstract-class test: Cannot instantiate abstract class ReportExporter
 
 ## AI tool statement
 
-I used Copilot AI to explain PHP object-oriented concepts and error messages, design the class structure, implement the assignment files, and validate the command-line output. I reviewed the generated code and test outputs before submission.
+I used Copilot AI for support with PHP object-oriented concepts, error explanations, troubleshooting, and validation of the command-line output. I reviewed, understood, and verified the submitted code and test results before submission.
