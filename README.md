@@ -28,6 +28,7 @@ Name: Ama Mensah
 Valid DCIT 201 score: added
 Valid MATH 101 score: added
 Above 100 score: rejected
+Below 0 score: rejected
 Duplicate course: rejected
 Bad course code: rejected
 Course count: 2
@@ -36,6 +37,7 @@ DCIT 201 grade: A
 MATH 101 grade: B+
 Missing course grade: N/A
 Empty-name test: Name cannot be empty.
+Invalid student-ID test: Student ID must be exactly 8 digits.
 Private scores test: Cannot access private property StudentRecord::$scores
 Readonly studentId test: Cannot modify readonly property StudentRecord::$studentId
 ```

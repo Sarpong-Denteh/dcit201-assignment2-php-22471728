@@ -11,6 +11,7 @@ echo "Name: {$record->getName()}\n";
 echo 'Valid DCIT 201 score: ' . ($record->addScore('DCIT 201', 82.5) ? 'added' : 'rejected') . "\n";
 echo 'Valid MATH 101 score: ' . ($record->addScore('MATH 101', 76.0) ? 'added' : 'rejected') . "\n";
 echo 'Above 100 score: ' . ($record->addScore('STAT 101', 101.0) ? 'added' : 'rejected') . "\n";
+echo 'Below 0 score: ' . ($record->addScore('ECON 101', -5.0) ? 'added' : 'rejected') . "\n";
 echo 'Duplicate course: ' . ($record->addScore('DCIT 201', 90.0) ? 'added' : 'rejected') . "\n";
 echo 'Bad course code: ' . ($record->addScore('dcit201', 70.0) ? 'added' : 'rejected') . "\n";
 echo "Course count: {$record->getCourseCount()}\n";
@@ -23,6 +24,12 @@ try {
     $record->setName('   ');
 } catch (InvalidArgumentException $error) {
     echo "Empty-name test: {$error->getMessage()}\n";
+}
+
+try {
+    new StudentRecord('123', 'Test Student');
+} catch (InvalidArgumentException $error) {
+    echo "Invalid student-ID test: {$error->getMessage()}\n";
 }
 
 try {
